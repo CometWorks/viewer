@@ -19,7 +19,7 @@ asteroid voxels, and future entity-focused views.
 
 ## Quasar Integration
 
-Quasar installs this repository as a Quasar UI plugin through QuasarHub. The hub
+Quasar installs this repository as a Quasar UI plugin through Quasar Hub. The hub
 manifest pins a commit, Quasar clones that commit, builds the adapter project,
 and mounts `src/CometWorks.EntityViewer/wwwroot` under
 `/_quasar/plugins/cometworks.entityviewer/`.
@@ -37,7 +37,7 @@ The repository follows the Quasar UI plugin template split:
   Engineers scene-capture code.
 
 During local development, the adapter references a sibling Quasar checkout when
-`QuasarPluginAbstractionsProject` resolves. During QuasarHub installation,
+`QuasarPluginAbstractionsProject` resolves. During Quasar Hub installation,
 Quasar passes `QuasarPluginAbstractionsAssembly` so the plugin builds against
 the exact `Quasar.Plugin.Abstractions.dll` loaded by the running Quasar worker.
 
@@ -94,7 +94,7 @@ IndexedDB. Other browsers use the backup folder picker. Selections carry across
 grid dialogs while the Quasar Entities list stays open and must be made again
 after a page reload.
 
-Viewer releases are installed from pinned QuasarHub revisions. Publish the
+Viewer releases are installed from pinned Quasar Hub revisions. Publish the
 adapter and static assets together; no Quasar submodule update is required.
 
 ### Blazor WebAssembly dashboard integration

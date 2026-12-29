@@ -17,7 +17,7 @@
   </ItemGroup>
 
   <!-- The Quasar host supplies Quasar.Ui.Abstractions at runtime; never ship a copy with the plugin.
-       QuasarHub passes the running worker's DLL; a source checkout falls back to the sibling project. -->
+       Quasar Hub passes the running worker's DLL; a source checkout falls back to the sibling project. -->
   <ItemGroup Condition="'$(QuasarUiAbstractionsAssembly)' != '' and Exists('$(QuasarUiAbstractionsAssembly)')">
     <Reference Include="Quasar.Ui.Abstractions">
       <HintPath>$(QuasarUiAbstractionsAssembly)</HintPath>
